@@ -4,12 +4,12 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - 'modul7/**'
+      - 'Modul 7/**'
       - '.github/workflows/terraform-modul7.yml'
   push:
     branches: [main]
     paths:
-      - 'modul7/**'
+      - 'Modul 7/**'
       - '.github/workflows/terraform-modul7.yml'
 
 permissions:
