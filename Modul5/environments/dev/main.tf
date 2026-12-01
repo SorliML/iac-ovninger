@@ -16,15 +16,15 @@ locals {
 }
 
 resource "azurerm_resource_group" "main" {
-  name = "${var.kortnavn}-${var.project}-rg"
+  name     = "${var.kortnavn}-${var.project}-rg"
   location = var.location
 }
 
 module "stack" {
   source = "../../stacks"
 
-  kortnavn           = var.kortnavn
-  project            = var.project
-  location           = var.location
+  kortnavn            = var.kortnavn
+  project             = var.project
+  location            = var.location
   resource_group_name = azurerm_resource_group.main.name
 }
