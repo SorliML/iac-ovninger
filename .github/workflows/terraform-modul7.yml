@@ -4,12 +4,12 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - 'Modul 7/**'
+      - 'Modul5/Modul 7/**'
       - '.github/workflows/terraform-modul7.yml'
   push:
     branches: [main]
     paths:
-      - 'Modul 7/**'
+      - 'Modul5/Modul 7/**'
       - '.github/workflows/terraform-modul7.yml'
 
 permissions:
@@ -23,7 +23,7 @@ concurrency:
 
 defaults:
   run:
-    working-directory: Modul 7    # her bor Terraform-rota
+    working-directory: Modul5/Modul 7    # her bor Terraform-rota
 
 env:
   ARM_USE_OIDC:        "true"
