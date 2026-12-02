@@ -21,8 +21,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 module "network" {
-  source = "../modules/network"
-
+  source              = "git::https://github.com/SorliML/iac-ovninger.git//Modul5/modules/network?ref=network-v1.0.0"
   resource_group_name = azurerm_resource_group.rg.name
   location            = var.location
 
